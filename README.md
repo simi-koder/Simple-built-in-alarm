@@ -17,7 +17,14 @@ Stavy alarmu: IDLE -> LOCKING -> LOCKED -> UNLOCKING -> IDLE / TRIGGERED.
 ![Stavov7 automat LED](fig/state_machine_led.png)
 
 ## PROSTREDIE
- - HW:          FITkit3, MCU MK60DN512VMD10 (Cortex-M4)
+ - HW:
+    - FITkit3, MCU MK60DN512VMD10 (Cortex-M4)
+    - membránová klávesnica 4x4
+    - RFID modul RC-522 (čítačka + karta + čip)
+    - modul SB00312A s PIR senzorom
+    - modul s RGB LED
+    - piezobzučiak na doske FITkit3 (PTA4)
+    - nepájivé kontaktné pole (BreadBoard)
  - IDE:         VS Code + MCUXpresso for VS Code v26.9.44
  - Prekladač:   Arm GNU Toolchain 14.2.rel1 (arm-none-eabi-gcc), newlib-nano
  - Zostavenie:  CMake + Ninja
